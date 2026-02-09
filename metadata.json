@@ -1,0 +1,7 @@
+{
+  "name": "GNEXUS PROMPT MAKER",
+  "description": "The world's most advanced prompt engineering suite for high-fidelity image, video, and code synthesis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
