@@ -1,4 +1,3 @@
-
 export enum PromptModality {
   IMAGE = 'image',
   VIDEO = 'video',
@@ -11,6 +10,7 @@ export type OutputFormat = 'json' | 'normal';
 
 export interface PromptConfig {
   modality: PromptModality;
+  seed?: number;
   style: string;
   mood: string;
   lighting: string;
@@ -34,6 +34,7 @@ export interface PromptOutput {
   tags: string[];
   tips: string[];
   modality: PromptModality;
+  currentLineCount?: number;
 }
 
 export interface MultiModalPromptResult {
@@ -41,5 +42,4 @@ export interface MultiModalPromptResult {
   videoPrompt?: PromptOutput;
   textPrompt?: PromptOutput;
   codePrompt?: PromptOutput;
-  extensionPrompt?: PromptOutput;
 }
